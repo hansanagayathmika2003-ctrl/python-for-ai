@@ -1,4 +1,4 @@
-# helpers.py
+#    helpers.py
 
 def calculate_total(quantity, price):
     """Calculate total for a single item"""
